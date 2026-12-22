@@ -16,7 +16,7 @@
   "dependencies": {
     "@tsumori/core": "workspace:*",
     "@tsumori/db": "workspace:*",
-    "better-auth": "1.6.25",
+    "better-auth": "1.7.16",
     "hono": "^4.10.0"
   },
   "devDependencies": {
